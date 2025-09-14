@@ -1,0 +1,194 @@
+@font-face {
+    font-family: "Noto Sans";
+    src: url("/assets/fonts/NotoSans.ttf");    
+}
+@font-face {
+    font-family: "Ysabeau";
+    src: url("/assets/fonts/YsabeauInfant.ttf")
+}
+html {
+    padding: 0px 100px 0px 100px;
+    background-color: white;
+    font-family: "Ysabeau";
+}
+body {
+     background-color: #FBFBF2;
+     margin-top: 0;
+}
+header {
+    background-color: #3E56A7;    
+    color: white; 
+    padding: 0px 50px 20px 50px;
+    height: 100px;
+}
+header div {
+    display: inline;
+    float: left;
+    padding: 10px ;
+    margin-left: 25px;
+}
+header div h1, header div h3 {
+    margin: 0;
+}
+header div h3{
+    padding-top: 20px;
+}
+header nav{
+    display: inline;
+    float: right;
+    padding-right: 30px;
+}
+header li { 
+    display: inline;
+    list-style-type: none;
+    text-decoration: none;
+}    
+header a{ 
+    list-style-type: none;
+    text-decoration: none;
+    color: rgb(181, 22, 22);
+    margin: 5px;  
+}
+
+.shadow {
+    border-radius: 10px; 
+    box-shadow: 5px 5px 15px gray;
+}
+
+/* section 1 */
+.article1 {
+    margin: 20px 80px 20px 80px;
+    padding-bottom: 100px;
+    background-color: white;
+}
+
+.image1 {
+    display: inline;
+    float: left;
+    margin: 40px 40px 40px 40px; 
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: contain; 
+    border: 8px solid #3E56A7; 
+}
+.qui-suis-je {
+    padding: 20px;
+    text-align: justify;
+    padding-right: 40px;
+}
+
+/* section 2 */
+.article2 {
+    margin: 20px 80px 20px 80px;
+    background-color: white;
+    padding: 10px 30px 10px 30px;
+}
+.article2 dt {
+    font-weight: bold;
+    font-size: 20px;
+}
+.article2 dd {
+    margin: 0;
+    font-size: 15px;
+    padding: 10px 0;
+}
+.article2 dl {
+    margin-left: 30px;
+}
+.image2 {
+    display: inline;
+    float: right;
+    margin: 40px 40px 40px 40px; 
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover; 
+    border: 8px solid #3E56A7; 
+}
+
+/* section 3 */
+.article3 {
+    margin: 20px 80px 20px 80px;
+    background-color: white;
+    min-height: 300px;
+}
+.article3 dt {
+    font-weight: bold;
+    font-size: 20px;
+}
+.article3 dd {
+    margin: 0;
+    font-size: 15px;
+    padding: 10px 0;
+}
+.article3 dl {
+    margin-left: 30px;
+}
+.article3 div {
+    display: inline;
+    float: right;
+    margin-right: 55px;
+}
+.image3 {
+    display: inline;
+    float: left;
+    margin: 40px 40px 40px 40px; 
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover; 
+    border: 8px solid #3E56A7; 
+}
+.contact {
+    font-family: "Ysabeau";
+}
+#email, #message, #submit {
+    display: block;
+}
+footer {
+    min-height: 250px;
+    background-color: #202945 ;
+    color: white;
+    padding-bottom: 30px;
+}
+
+footer h1 {
+    font-size: 25px;
+    font-weight: bold;
+    font-family: "Noto Sans";
+}
+
+footer section {
+    display: inline;
+    float: left;
+    margin-left: 150px;
+    margin-top: 20px;
+}
+footer form input, footer form textarea {
+    color: gray
+}
+
+footer form input#submit {
+    border-radius: 10px;
+    color: white;
+    background-color: #202945;
+    border: 1px solid white;
+    margin-top: 2px;
+}
+
+footer .contact {
+    display: inline;
+    float: right;
+    margin-right: 150px;
+    margin-top: 80px;
+}
+
+footer .contact p {
+    font-style: italic;
+    font-size: 14px;
+} 
+
+footer .contact p {
+    margin: 0;
+}
